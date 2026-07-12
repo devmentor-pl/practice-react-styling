@@ -1,6 +1,7 @@
 import React from 'react';
 
-import { Row, Col, Tabs as RBTabs, Tab as RBTab, } from 'react-bootstrap';
+import { Row, Col, Tabs as RBTabs, Tab as RBTab, Form, } from 'react-bootstrap';
+import { Tab, Tabs } from '../src/components/Tabs'
 
 const Task04 = () => {
     return (
@@ -19,7 +20,18 @@ const Task04 = () => {
                 </RBTabs>
             </Col>
             <Col>
-                Tabs!
+                <Tabs defaultActiveKey='profile'>
+                    <Tab eventKey='home' title="Home">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis libero modi quaerat perspiciatis nesciunt pariatur praesentium. Similique ullam facere quod maxime molestias a quis itaque, dolores omnis. Voluptates, itaque iure?</p>
+                    </Tab>
+                    <Tab eventKey="profile" title="Profile">
+
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque magni quam aspernatur eius dolore quia, veniam accusamus iure sit cumque nulla officiis iste, vel rerum ipsa necessitatibus mollitia quos cupiditate?</p>
+                    </Tab>
+                    <Tab eventKey="contact" title="Contact" disabled>
+                        <p>This is contact content.</p>
+                    </Tab>
+                </Tabs>
             </Col>
         </Row>
     )
